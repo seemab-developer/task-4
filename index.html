@@ -1,0 +1,563 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <style>
+      :root{
+          --orange-color:rgb(255, 174, 0);
+               
+      }
+
+      nav{
+  height: 70px;
+  background-color:#0000008c ;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: fixed;
+  top: 0px;
+  left: 0px; 
+  z-index: 1;
+      }
+
+      ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+      }
+      
+      header{
+        background-image: url(img/header-bg.jpg);
+        height: 100vh;
+        background-position: center center;
+        background-size: cover;
+        color: white;
+        position: relative;
+        margin-bottom:150px ;
+      }
+
+      header .overlap{
+        height: 100vh;
+        width: 100%;
+        background-color: #000000b2;
+      }
+
+
+      header h1{
+        font-size: 70px;
+        font-weight: bold;
+      }
+
+      .main{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 80%;
+  gap: 20px;
+      }
+
+      .long-input{
+  width: 420px;
+  height: 40px;
+  display: block;
+  margin: 0 auto 10px auto;
+      } 
+
+      .main .row .col-6{
+  height: 40px;
+  width: 200px;
+  margin: 0 5px 10px 5px;
+
+      }
+
+      .row{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+      }
+
+     .main input{
+  border: none; 
+  border-radius: 5px;
+  padding-left: 10px;
+      }
+
+      .btn{
+  background-color: var(--orange-color);
+  color: white;
+  border: none;
+  border-radius: 0px;
+  height: 40px;}
+
+  .btn:hover{
+    background: none;
+    color: var(--orange-color);
+    transition: 0.3s;
+    cursor: pointer;
+    border: solid  0.5px;
+  }
+
+  .main-body .btn{
+    width: 200px;
+  }
+     
+  .services{
+text-align: center;
+
+  }
+
+.services .row .card{
+  border: none;
+  background-color: ghostwhite;
+  border-radius: 0px;
+  text-align: left;
+}
+
+  .services .row .card:hover{
+    box-shadow: 0px 0px 10px rgba(54, 54, 54, 0.2);
+    transition: 0.3s;
+    cursor: pointer;
+    scale: 1.05;
+  }
+
+.card:hover h5{
+  color: var(--orange-color);
+  transition: 0.3s;
+  cursor: pointer;
+
+}
+
+.Connected{
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+
+.Connected div{
+  width: 50%;
+  padding: 20px;
+}
+
+.Connected div img{
+  width: 100%;}
+
+
+.Audi {
+  background-color: ghostwhite;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+
+.Audi ul li{
+  color: gray;
+  display: flex;
+
+}
+
+.Audi ul{
+display: flex;
+justify-content: left;
+flex-direction: column;
+font-size: small;
+align-items: start;
+
+}
+
+
+.Audi div img{
+width: 100%;
+height: auto;
+
+}
+
+.Audi div {
+width: 50%;
+
+}
+
+.project{
+  background-color: var(--orange-color);
+  padding: 20px 0;
+  margin-bottom: 150px;
+  height: 35vh;
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  color: rgba(27, 27, 27, 0.897);
+}
+
+.project ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+    color: rgba(27, 27, 27, 0.897);
+    font-size: large;
+}
+
+.img1{
+  background-image: url(img/callaction-bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-color: rgb(0, 0, 0);
+  height: 50vh;
+  margin-top: 150px !important;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.img1 .overlap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.img1 > *:not(.overlap) {
+  position: relative;
+  z-index: 2;
+}
+
+.card-body div img{
+  width: 100%;
+  height: auto; 
+
+}
+
+.card-body div{
+  width: 100%;
+  height: auto;
+}
+
+.div1 .services .row {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.div1 .services .row .card {
+  min-width: 18rem;
+  flex: 0 0 18rem;
+  margin: 0;
+}
+
+footer{
+gap: 50px;
+
+}
+
+  </style>
+  
+   
+  
+  
+  
+  </head>
+  <body>
+    <nav class="d-none d-md-block" style="width:100%;">
+      <div style="display: flex; align-items: center; width: 100%; justify-content: space-between;">
+        <img src="img/logo.png" alt="..." style="display: block; margin-left: 24px; padding: 12px 0; height: 48px;">
+        <ul style="display: flex; justify-content: center; align-items: center; gap: 20px; margin: 0 24px 0 0; padding: 0; list-style-type: none;">
+          <li>HOME</li>
+          <li>ABOUT</li>
+          <li>CARS</li>
+          <li>SERVICES</li>
+          <li>TEAM</li>
+          <li>BLOG</li>
+          <li>CONTACT</li>
+          <li>PAGES</li>
+        </ul>
+      </div>
+    </nav>
+   <header >
+      <div class="overlap"></div>
+      <div class="main ">
+        <div class="main-body">
+          <p>the Royal Essence of Journey</p>
+           <h1>Relaxed Journey Ever</h1>
+           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+           <button class="btn ">RENT CAR NOW</button>
+        </div>
+        <div class="d-flex justify-content-center align-items-center flex-column gap-3 p-4" style="background-color: rgba(38, 157, 255, 0.116); border-radius: 10px; width: 450px;">
+          <p class="">Book Your Car Today!</p>
+          <input type="text" class="long-input" placeholder="Select Your Car">
+          <div class="row">
+            <!-- <div style="display: flex; flex-direction: column; width: 48%; gap: 10px;"> -->
+              <input type="text" class="col-6" placeholder="Pickup"><input type="text" class="col-6" placeholder="Return">
+              <input type="text" class="col-6" placeholder="Time"><input type="text" class="col-6" placeholder="Date">
+            <!-- </div> -->
+          </div>
+          <input type="text" class="long-input" placeholder="Full Name">
+          <input type="email" class="long-input" placeholder="Email Address">
+          <input type="tel" class="long-input" placeholder="Phone Number">
+          <button class="btn long-input">CONFIRM CAR BOOKING</button>
+        </div>
+      </div>
+
+      
+   
+    </header>
+
+    <div class="services d-flex justify-content-around align-items-center flex-column ">
+      <div>
+        <h2>What Services we offer to our clients</h2>
+      <p>Who are in extremely love with eco friendly system.</p>
+      </div>
+  <div class="row" style="width: 90%; margin-bottom: 50px;">
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+      </div>
+    </div>
+
+  <div class="Connected">
+    <div>
+      <img src="img/about-img.jpg" alt="">
+    </div>
+    <div>
+      <h2>
+        Globally Connectedby Large Network
+      </h2>
+      <p style="font-weight: bold;">We are here to listen from you deliver exellence</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.get details</p>
+      <button class="btn">GET DETAILS</button>
+    </div>
+  </div> 
+
+
+    <div class="services d-flex justify-content-around align-items-center flex-column " style="margin-top: 150px; margin-bottom: 150px;">
+        <h2>What Services we offer to our clients</h2>
+      <p>Who are in extremely love with eco friendly system.</p>
+      </div>
+
+<div class="Audi d-flex" style="width: 90%; margin: auto; gap: 50px; margin-bottom: 150px; color: gray;">
+  <div>
+    <div class="d-flex justify-content-between align-items-center  gap-3 p-4" style=" margin: auto; ">
+      <h6 style="font-weight: bold; color: black;">Audi 3000 msi</h6>
+      <h4 style="color: var(--orange-color);">$149/day</h4>
+    </div>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    </p>
+
+    <ul>
+      <li><i class="fa-solid fa-check"></i> 2.5L 4 Cylinder</li>
+      <li><i class="fa-solid fa-check"></i> 250 Horsepower</li>
+      <li><i class="fa-solid fa-check"></i> 8-Speed Automatic</li>
+      <li><i class="fa-solid fa-check"></i> Front-Wheel Drive</li>
+    </ul>
+
+  </div>
+  <div>
+    <img src="img/car.jpg" alt="...">
+  </div>
+</div>
+
+    
+<div class="project">
+  <ul>
+    <li>
+      <h4 style="font-size: 50px; font-weight: bolder;">2536</h4>
+      <p>Projects Completed</p>
+    </li>
+    <li>
+      <h4  style="font-size: 50px; font-weight: bolder;">6784</h4>
+      <p>Projects Completed</p>
+    </li>
+    <li>
+      <h4  style="font-size: 50px; font-weight: bolder;">1059</h4>
+      <p>Projects Completed</p>
+    </li>
+    <li>
+      <h4  style="font-size: 50px; font-weight: bolder;">2239</h4>
+      <p>Projects Completed</p>
+    </li>
+    <li>
+      <h4  style="font-size: 50px; font-weight: bolder;">435</h4>
+      <p>Projects Completed</p>
+    </li>
+  </ul>
+</div>
+
+  <div class="services d-flex justify-content-around align-items-center flex-column ">
+      <div style="margin-bottom:50px ;">
+        <h2 style="font-size:40px; font-weight: bold;">Some Features that Made us Unique</h2>
+      <p>Who are in extremely love with eco friendly system.</p>
+      </div>
+      <div class="row d-flex justify-content-center align-items-center gap-4" style="width: 90%; margin-bottom: 50px;">
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-4" style="width: 20rem; text-align: center;">
+  <div class="card-body">
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+      </div>
+    </div>
+
+<div class="img1 d-flex justify-content-center align-items-center flex-column gap-3 p-4" style=" margin: auto; margin-bottom: 150px; position: relative;">
+  <div class="overlap"></div>
+  <h2>Experience Great Support</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+  <button class="btn">REACH OUR SUPPORT TEAM</button>
+</div>
+
+
+
+<div class="div1">
+<div class="services d-flex justify-content-around align-items-center flex-column ">
+      <div style="margin-bottom:50px ;">
+        <h2 style="font-size:40px; font-weight: bold;">Some Features that Made us Unique</h2>
+      <p>Who are in extremely love with eco friendly system.</p>
+      </div>
+      <div class="row d-flex justify-content-center align-items-center gap-4" style="width: 90%; margin-bottom: 50px;">
+        <div class="card col-1" style="width: 18rem; text-align: center;">
+  <div class="card-body">
+    <div>
+      <img src="img/b1.jpg" alt="...">
+    </div>
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-1" style="width: 18rem; text-align: center;">
+  <div class="card-body">
+    <div>
+      <img src="img/b2.jpg" alt="...">
+    </div>
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-1" style="width: 18rem; text-align: center;">
+  <div class="card-body">
+    <div>
+      <img src="img/b3.jpg" alt="...">
+    </div>
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+        <div class="card col-1" style="width: 18rem; text-align: center;">
+  <div class="card-body">
+    <div>
+      <img src="img/b4.jpg" alt="...">
+    </div>
+    <h5 class="card-title">Expert Technicians</h5>
+    <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+  </div>
+</div>
+
+ 
+      </div>
+    </div>
+</div>
+
+
+    
